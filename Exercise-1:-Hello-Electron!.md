@@ -1,6 +1,4 @@
-# Exercise 1: Hello Electron!
-
-### Install required software (if you haven't already)
+## Install required software (if you haven't already)
 
 1. Install Node.js - https://nodejs.org
 1. Install Visual Studio Code - http://code.visualstudio.com
