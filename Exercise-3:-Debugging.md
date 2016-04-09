@@ -20,7 +20,7 @@ document.addEventListener( "DOMContentLoaded", function() {
   // ...previous code
   
   let btn = document.getElementById( "clickme" );
-  btn.addEventListener( "click", function() {
+  btn.addEventListener( "click", function( e ) {
     console.log( "I was clicked." );
   } );
 } );
@@ -29,9 +29,17 @@ document.addEventListener( "DOMContentLoaded", function() {
 ### Use Dev Tools
 
 * Click on Sources
+* Click on `app.js`
+* Add a breakpoint to `console.log( "I was clicked." );`
+* Click the "Click Me" button
 
+> Does the script stop on the breakpoint?
+
+> Under the "Scope" tab you should be able to inspect local variables `e` and `this`.
 
 ## Debugging Main Process with Visual Studio Code
+
+* Quit the Electron application
 
 ### Configure Visual Studio Code
 
@@ -40,9 +48,19 @@ document.addEventListener( "DOMContentLoaded", function() {
 * Select Debug Environment: Choose "Node.js"
 * Edit launch.json
 
+Change:
+
+```
+"runtimeExecutable": null,
+```
+
+to:
+
 ```
 "runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron",
 ```
 
-* Set breakpoint in `main.js`
+* Set breakpoint in `main.js` on `mainWindow = new BrowserWindow( { width: 800, height: 600 } );`
 * Click Start or press `F5`
+
+> You should be able to inspect local variables and see the call stack.
