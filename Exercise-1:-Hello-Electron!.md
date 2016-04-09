@@ -1,7 +1,7 @@
 ### Install required software (if you haven't already)
 
-1. Install Node.js - https://nodejs.org
-1. Install Visual Studio Code - http://code.visualstudio.com
+1. Install [Node.js](https://nodejs.org)
+1. Install [Visual Studio Code](http://code.visualstudio.com)
 
 ### Create a new Node.js project folder
 
