@@ -64,3 +64,5 @@ to:
 * Click Start or press `F5`
 
 > You should be able to inspect local variables and see the call stack.
+
+> You should be able to Step Over (`F10`) and Continue (`F5`).
