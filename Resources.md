@@ -1,20 +1,22 @@
-### Tools:
+### Tools
 
-* [electron-debug](https://www.npmjs.com/package/electron-debug) - Useful debugging tools, toggle Chrome Dev Tools
-* [electron-reload](https://www.npmjs.com/package/electron-reload) - Monitors file changes and automatically reloads application
-* [electron-packager](https://www.npmjs.com/package/electron-packager) - Create distributable applications (e.g. `.app` and `.exe`) for each platform 
-* [electron-builder](https://www.npmjs.com/package/electron-builder) - Create installers for Electron apps
-* [electron-updater](https://www.npmjs.com/package/electron-updater) - Auto-updates for Electron apps
-* [electron-mocha](https://www.npmjs.com/package/electron-mocha)- Mocha tests for Electron
+|Name|Description|
+|:---|:---|
+|[electron-debug](https://www.npmjs.com/package/electron-debug)|Useful debugging tools, toggle Chrome Dev Tools|
+|[electron-reload](https://www.npmjs.com/package/electron-reload)|Monitors file changes and automatically reloads application|
+|[electron-packager](https://www.npmjs.com/package/electron-packager)|Create distributable applications (e.g. `.app` and `.exe`) for each platform|
+|[electron-builder](https://www.npmjs.com/package/electron-builder)|Create installers for Electron apps|
+|[electron-updater](https://www.npmjs.com/package/electron-updater)|Auto-updates for Electron apps|
+|[electron-mocha](https://www.npmjs.com/package/electron-mocha)|Mocha tests for Electron|
 
-### Boilerplate / Starter Projects:
+### Boilerplate / Starter Projects
 
-* [electron-prebuilt-compile](https://github.com/paulcbetts/electron-prebuilt-compile) - Drop-in replacement for `electron-prebuilt` that natively supports ES6, TypeScript, React, LESS, Jade, and more.
-* [electron-boilerplate](https://github.com/szwacz/electron-boilerplate) - Starter that includes tests, packaging, `electron-builder` for installers
-* [electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate) - Starter with React, Redux, React Router, Webpack, and hot-module reloading
+* [electron-prebuilt-compile](https://github.com/paulcbetts/electron-prebuilt-compile): Drop-in replacement for `electron-prebuilt` that natively supports ES6, TypeScript, React, LESS, Jade, and more.
+* [electron-boilerplate](https://github.com/szwacz/electron-boilerplate): Starter that includes tests, packaging, `electron-builder` for installers
+* [electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate): Starter with React, Redux, React Router, Webpack, and hot-module reloading
 
 ### Other Resources
 
-* [awesome-electron](https://github.com/sindresorhus/awesome-electron) - The largest collection of Electron resources, tools, projects, and more
-* [photonkit](http://photonkit.com/) - Electron CSS for native-looking desktop applications
-* [Electron Playbook](https://www.pluralsight.com/courses/electron-playbook) - Video training of tips and techniques building Electron applications, by Rob Conery (Pluralsight subscription required)
+* [awesome-electron](https://github.com/sindresorhus/awesome-electron): The largest collection of Electron resources, tools, projects, and more
+* [photonkit](http://photonkit.com/): Electron CSS for native-looking desktop applications
+* [Electron Playbook](https://www.pluralsight.com/courses/electron-playbook): Video training of tips and techniques building Electron applications, by Rob Conery (Pluralsight subscription required)
