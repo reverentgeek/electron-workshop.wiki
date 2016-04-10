@@ -4,7 +4,7 @@
 npm install --save-dev electron-packager
 ```
 
-### Modify package.json
+### Update package.json
 
 Add scripts for packaging the application for different platforms
 
