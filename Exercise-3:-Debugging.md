@@ -26,6 +26,17 @@ document.addEventListener( "DOMContentLoaded", function() {
 } );
 ```
 
+### Update main.js
+
+Add a call to `openDevTools()` after the call `loadURL()`
+
+```
+	mainWindow.loadURL( "file://" + __dirname + "/index.html" );
+	mainWindow.webContents.openDevTools();
+```
+
+> You can also use `openDevTools( { detach: true } )` to launch the dev tools in a separate window.
+
 ### Use Dev Tools
 
 * Click on Sources
