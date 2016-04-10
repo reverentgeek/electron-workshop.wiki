@@ -15,7 +15,7 @@ Download workshop presentation: [Powerpoint](https://github.com/reverentgeek/ele
 
 |Name|Description|
 |:---|:---|
-|[electron-prebuilt-compile](https://github.com/paulcbetts/electron-prebuilt-compile)|Drop-in replacement for `electron-prebuilt` that natively supports ES6, TypeScript, React, LESS, Jade, and more.|
+|[electron-prebuilt-compile](https://github.com/paulcbetts/electron-prebuilt-compile)|Drop-in replacement for `electron-prebuilt` that natively supports ES6, TypeScript, React, LESS, Jade, and more|
 |[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)|Starter that includes tests, packaging, `electron-builder` for installers|
 |[electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate)|Starter with React, Redux, React Router, Webpack, and hot-module reloading|
 
