@@ -37,6 +37,10 @@ document.addEventListener( "DOMContentLoaded", function() {
 
 > Under the "Scope" tab you should be able to inspect local variables `e` and `this`.
 
+* Click "Step over next function call"
+
+> Under the "Console" tab, you should see the message "I was clicked." output to the console.
+
 ## Debugging Main Process with Visual Studio Code
 
 * Quit the Electron application
