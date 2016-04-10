@@ -15,6 +15,6 @@
 
 ### Other Resources
 
-* [awesome-electron](https://github.com/sindresorhus/awesome-electron) - THE collection of Electron resources, OSS projects, and more
+* [awesome-electron](https://github.com/sindresorhus/awesome-electron) - The largest collection of Electron resources, tools, projects, and more
 * [photonkit](http://photonkit.com/) - Electron CSS for native-looking desktop applications
 * [Electron Playbook](https://www.pluralsight.com/courses/electron-playbook) - Video training of tips and techniques building Electron applications, by Rob Conery (Pluralsight subscription required)
