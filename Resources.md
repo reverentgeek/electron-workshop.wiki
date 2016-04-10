@@ -1,5 +1,8 @@
 ### Tools:
 
+* [electron-debug](https://www.npmjs.com/package/electron-debug) - Useful debugging tools, toggle Chrome Dev Tools
+* [electron-reload](https://www.npmjs.com/package/electron-reload) - Monitors file changes and automatically reloads application
+* [electron-packager](https://www.npmjs.com/package/electron-packager) - Create distributable applications (e.g. `.app` and `.exe`) for each platform 
 * [electron-builder](https://www.npmjs.com/package/electron-builder) - Create installers for Electron apps
 * [electron-updater](https://www.npmjs.com/package/electron-updater) - Auto-updates for Electron apps
 * [electron-mocha](https://www.npmjs.com/package/electron-mocha)- Mocha tests for Electron
@@ -12,5 +15,6 @@
 
 ### Other Resources
 
-* [awesome-electron](https://github.com/sindresorhus/awesome-electron): THE collection of Electron resources, OSS projects, and more
+* [awesome-electron](https://github.com/sindresorhus/awesome-electron) - THE collection of Electron resources, OSS projects, and more
 * [photonkit](http://photonkit.com/) - Electron CSS for native-looking desktop applications
+* [Electron Playbook](https://www.pluralsight.com/courses/electron-playbook) - Video training of tips and techniques building Electron applications, by Rob Conery (Pluralsight subscription required)
