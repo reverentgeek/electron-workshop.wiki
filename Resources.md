@@ -1,0 +1,16 @@
+### Tools:
+
+* [electron-builder](https://www.npmjs.com/package/electron-builder) - Create installers for Electron apps
+* [electron-updater](https://www.npmjs.com/package/electron-updater) - Auto-updates for Electron apps
+* [electron-mocha](https://www.npmjs.com/package/electron-mocha)- Mocha tests for Electron
+
+### Boilerplate / Starter Projects:
+
+* [electron-prebuilt-compile](https://github.com/paulcbetts/electron-prebuilt-compile) - Drop-in replacement for `electron-prebuilt` that natively supports ES6, TypeScript, React, LESS, Jade, and more.
+* [electron-boilerplate](https://github.com/szwacz/electron-boilerplate) - Starter that includes tests, packaging, `electron-builder` for installers
+* [electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate) - Starter with React, Redux, React Router, Webpack, and hot-module reloading
+
+### Other Resources
+
+* [awesome-electron](https://github.com/sindresorhus/awesome-electron): THE collection of Electron resources, OSS projects, and more
+* [photonkit](http://photonkit.com/) - Electron CSS for native-looking desktop applications
