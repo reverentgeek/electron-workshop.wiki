@@ -1,6 +1,6 @@
 Download workshop presentation: [Powerpoint](https://github.com/reverentgeek/electron-workshop/raw/master/Electron%20Workshop.pptx) | [PDF](https://github.com/reverentgeek/electron-workshop/raw/master/Electron%20Workshop.pdf)
 
-Electron [official site](http://electron.atom.io/) | [repository](https://github.com/electron/electron)
+Electron: [official site](http://electron.atom.io/) | [repository](https://github.com/electron/electron)
 
 ### Tools
 
