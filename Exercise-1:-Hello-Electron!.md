@@ -76,6 +76,7 @@ app.on( "ready", function() {
 Create a file named `index.html` with the following:
 
 ```
+<!DOCTYPE html>
 <html>
 <head>
 	<meta charset="UTF-8">
