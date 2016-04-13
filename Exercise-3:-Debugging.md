@@ -88,6 +88,7 @@ to:
 ### Debug Main.js
 
 * Click the "Explorer" icon on the left
+* Select the `main.js` file
 * Set breakpoint in `main.js` on `mainWindow = new BrowserWindow( { width: 800, height: 600 } );` (hint: click to the left of the line number)
 * Click Start or press `F5`
 
