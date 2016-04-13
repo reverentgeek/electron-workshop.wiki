@@ -1,3 +1,7 @@
+Sometimes in an Electron application we need to communicate between the Renderer and the Main Process. For example, we may want the Main Process to do some background work, such as generating a report, so that the Renderer UI remains responsive. 
+
+In this exercise we will learn about Electron's IPC modules, which lets us send messages either asynchronously or synchronously between the Renderer and Main Process.
+
 ### Modify app.js
 
 Add an instance of `ipcRenderer` to the top of `app.js`.
