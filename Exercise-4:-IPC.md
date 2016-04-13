@@ -3,6 +3,7 @@
 Add an instance of `ipcRenderer` to the top of `app.js`.
 
 ```
+"use strict";
 const ipc = require( "electron" ).ipcRenderer;
 ```
 
