@@ -19,7 +19,7 @@ mkdir electron-workshop
 Windows: 
 
 ```
-cd "My Documents" 
+cd "%userprofile%\My Documents" 
 md electron-workshop
 ```
 
