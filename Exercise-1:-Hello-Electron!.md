@@ -1,9 +1,12 @@
-With Node.js, a good text editor, and some basic Web skills, Electron.js makes it easy to start creating cross-platform desktop applications! 
+There are several "boilerplate" projects that provide a great framework for building Electron apps. However, starting with a boilerplate can be overwhelming, because you are having to learn both Electron and the boilerplate project at the same time. 
+
+In my opinion, it's better to start by simply learning Electron. Then, once you have a good foundation in Electron, you will better understand the challenges these boilerplate projects solve.
 
 ### Install required software (if you haven't already)
 
 1. Install [Node.js](https://nodejs.org)
 1. Install [Visual Studio Code](http://code.visualstudio.com)
+1. Optional: [Git](https://git-scm.com/)
 
 ### Create a new Node.js project folder
 
