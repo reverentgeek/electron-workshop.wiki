@@ -1,3 +1,5 @@
+With Node.js, a good text editor, and some basic Web skills, Electron.js makes it easy to start creating cross-platform desktop applications! 
+
 ### Install required software (if you haven't already)
 
 1. Install [Node.js](https://nodejs.org)
