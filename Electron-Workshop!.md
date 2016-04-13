@@ -1,4 +1,4 @@
-With Node.js, a good text editor, and some basic Web skills, Electron.js makes it easy to start creating cross-platform desktop applications! 
+With Node.js, a good text editor, and some basic Web skills, Electron.js makes it easy to create cross-platform desktop applications! 
 
 ## Prerequisites:
 
