@@ -1,3 +1,7 @@
+Most of the code you create for an Electron application is for the Render, running in Chrome. As you iterate on changes and tweaks, it becomes tedious to close and relaunch your application to see every change. 
+
+In this exercise, we will learn to use `electron-reload` to monitor our files for changes, and automatically refresh our UI without having to restart the application.
+
 ### Add `electron-reload` to project
 
 ```
