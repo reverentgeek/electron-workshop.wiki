@@ -1,3 +1,7 @@
+After we've created our Electron application, we need a way to package it into a executable we can give to other people to use it.
+
+In this exercise we will learn how to use `electron-packager` to create an application for each platform.
+
 ### Install `electron-packager`
 
 ```
