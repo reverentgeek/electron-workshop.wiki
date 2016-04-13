@@ -1,4 +1,6 @@
-## Debugging Render using the Chrome Dev Tools
+Every software development process needs good debugging tools. In this exercise, we will learn how to use the Chrome Dev Tools to debug our Renderer code, and Visual Studio Code's debugging tools to debug our Main Process.
+
+## Debugging Renderer using the Chrome Dev Tools
 
 ### Update index.html
 
