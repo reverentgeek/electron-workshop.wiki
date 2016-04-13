@@ -43,9 +43,11 @@ Add a call to `openDevTools()` after the call `loadURL()`
 
 ### Use Dev Tools
 
+![Chrome Dev Tools](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-chrome-devtools.png)
+
 * Click on Sources
 * Click on `app.js`
-* Add a breakpoint to `console.log( "I was clicked." );`
+* Add a breakpoint to `console.log( "I was clicked." );` (hint: click to the left of the line number)
 * Click the "Click Me" button
 
 > Does the script stop on the breakpoint?
@@ -62,10 +64,12 @@ Add a call to `openDevTools()` after the call `loadURL()`
 
 ### Configure Visual Studio Code
 
+![Chrome Dev Tools](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-vs-debug-setup.png)
+
 * Click Debug icon on left
 * Click gear icon (open launch.json)
 * Select Debug Environment: Choose "Node.js"
-* Edit launch.json
+* Update launch.json with the following:
 
 Change:
 
@@ -79,7 +83,12 @@ to:
 "runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron",
 ```
 
-* Set breakpoint in `main.js` on `mainWindow = new BrowserWindow( { width: 800, height: 600 } );`
+* Save launch.json
+
+### Debug Main.js
+
+* Click the "Explorer" icon on the left
+* Set breakpoint in `main.js` on `mainWindow = new BrowserWindow( { width: 800, height: 600 } );` (hint: click to the left of the line number)
 * Click Start or press `F5`
 
 > You should be able to inspect local variables and see the call stack.
