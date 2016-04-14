@@ -35,11 +35,15 @@ cd electron-workshop
 npm init
 ```
 
+> Note: `npm init` creates a new `package.json` file. It's okay to choose the defaults. You can edit the `package.json` later, if you wish.
+
 ### Install Electron
 
 ```
 npm install --save electron-prebuilt
 ```
+
+> Note: Every `npm install` in these exercises should be run from command line, from the root of your project directory.
 
 ### Open Project in Visual Studio Code
 
