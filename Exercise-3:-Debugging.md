@@ -81,8 +81,16 @@ Change:
 
 to:
 
+Mac
+
 ```
 "runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron",
+```
+
+Windows
+
+```
+"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron.cmd",
 ```
 
 * Save launch.json
