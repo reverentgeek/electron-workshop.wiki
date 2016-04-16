@@ -14,7 +14,7 @@ Add the following just below the other `require(...)` statements:
 
 ```
 const reload = require( "electron-reload" );
-reload( __dirname );
+reload( __dirname, { electron: require( "electron" ) } );
 ```
 
 ### Create app.js
