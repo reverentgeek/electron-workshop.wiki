@@ -1,4 +1,4 @@
-Every software development process needs good debugging tools. In this exercise, we will learn how to use the Chrome Dev Tools to debug our Renderer code, and Visual Studio Code's debugging tools to debug our Main Process.
+Every software development process needs good debugging tools. In this exercise, we will learn how to use the Chrome Dev Tools to inspect and debug our *Renderer* code, and Visual Studio Code's debugging tools to debug our *Main Process*.
 
 ## Debugging Renderer using the Chrome Dev Tools
 
@@ -18,17 +18,16 @@ Add a button to index.html:
 Add a click handler to the "Click Me" button.
 
 ```
-"use strict";
+document.addEventListener( "DOMContentLoaded", () => {
+    const version = process.version;
+    const info = document.getElementById( "info" );
+    info.textContent = `I'm running Node.js version: ${ version }`;
 
-document.addEventListener( "DOMContentLoaded", function() {
-	let version = process.version;
-	let e = document.getElementById( "info" );
-	e.textContent = "I'm running Node.js version: " + version;
-
-	let btn = document.getElementById( "clickme" );
-	btn.addEventListener( "click", function( e ) {
-		console.log( "I was clicked." );
-	} );
+    const btn = document.getElementById( "clickme" );
+    btn.addEventListener( "click", e => {
+        console.log( "I was clicked." );
+        console.log( e );
+    } );
 } );
 ```
 
@@ -37,13 +36,15 @@ document.addEventListener( "DOMContentLoaded", function() {
 Add a call to `openDevTools()` after the call `loadURL()`
 
 ```
-	mainWindow.loadURL( "file://" + __dirname + "/index.html" );
-	mainWindow.webContents.openDevTools();
+    mainWindow.loadURL( `file://${ __dirname }/index.html` );
+    if ( isDev ) {
+        mainWindow.webContents.openDevTools();
+    }
 ```
 
 > You can also use `openDevTools( { detach: true } )` to launch the dev tools in a separate window.
 
-### Use Dev Tools
+### Use Chrome Dev Tools
 
 ![Chrome Dev Tools](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-chrome-devtools.png)
 
@@ -71,29 +72,33 @@ Add a call to `openDevTools()` after the call `loadURL()`
 * Click Debug icon on left
 * Click gear icon (open launch.json)
 * Select Debug Environment: Choose "Node.js"
-* Update launch.json with the following:
+* Click "Add Configuration..."
+* Click "Node.js: Electron Main"
+* Save the launch.json file
 
-Change:
-
-```
-"runtimeExecutable": null,
-```
-
-to:
+Your configuration should now look like:
 
 Mac
 
 ```
-"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron",
+"type": "node",
+"request": "launch",
+"name": "Electron Main",
+"program": "${workspaceRoot}/main.js",
+"cwd": "${workspaceRoot}",
+"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron"
 ```
 
 Windows
 
 ```
-"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron.cmd",
+"type": "node",
+"request": "launch",
+"name": "Electron Main",
+"program": "${workspaceRoot}/main.js",
+"cwd": "${workspaceRoot}",
+"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron.cmd"
 ```
-
-* Save launch.json
 
 ### Debug Main.js
 
