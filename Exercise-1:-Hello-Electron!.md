@@ -42,8 +42,15 @@ npm init -y
 ```
 npm install --save-dev electron
 ```
-
 > Note: Every `npm install` in these exercises should be run from command line, from the root of your project directory.
+
+#### Question: Does Electron support JavaScript async/await?
+
+Not yet (as of August 1, 2017). However, you can install the latest beta that _does_ support async/await.
+
+```
+npm install --save-dev electron@beta
+```
 
 ### Open Project in Visual Studio Code
 
