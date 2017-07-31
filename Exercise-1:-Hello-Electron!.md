@@ -69,18 +69,18 @@ const { app, BrowserWindow } = electron;
 let mainWindow = null;
 
 app.on( "window-all-closed", () => {
-	if ( process.platform !== "darwin" ) {
-		app.quit();
-	}
+    if ( process.platform !== "darwin" ) {
+        app.quit();
+    }
 } );
 
 app.on( "ready", function() {
-	mainWindow = new BrowserWindow( { width: 800, height: 600 } );
-	mainWindow.loadURL( `file://${ __dirname }/index.html` );
+    mainWindow = new BrowserWindow( { width: 800, height: 600 } );
+    mainWindow.loadURL( `file://${ __dirname }/index.html` );
 
-	mainWindow.on( "closed", function() {
-		mainWindow = null;
-	} );
+    mainWindow.on( "closed", function() {
+        mainWindow = null;
+    } );
 } );
 ```
 
@@ -92,11 +92,11 @@ Create a file named `index.html` with the following:
 <!DOCTYPE html>
 <html>
 <head>
-	<meta charset="UTF-8">
-	<title>Hello Electron</title>
+    <meta charset="UTF-8">
+    <title>Hello Electron</title>
 </head>
 <body>
-	<h1>Hello from Electron!</h1>	
+    <h1>Hello from Electron!</h1>	
 </body>
 </html>
 ```
@@ -127,13 +127,13 @@ The `BrowserWindow` has a number of other events, including one named `ready-to-
 
 ```
 app.on( "ready", () => {
-	mainWindow = new BrowserWindow( { width: 800, height: 600, show: false } );
-	mainWindow.loadURL( `file://${ __dirname }/index.html` );
-	mainWindow.once( "ready-to-show", () => {
-		mainWindow.show();
-	} );
-	mainWindow.on( "closed", () => {
-		mainWindow = null;
-	} );
+    mainWindow = new BrowserWindow( { width: 800, height: 600, show: false } );
+    mainWindow.loadURL( `file://${ __dirname }/index.html` );
+    mainWindow.once( "ready-to-show", () => {
+        mainWindow.show();
+    } );
+    mainWindow.on( "closed", () => {
+        mainWindow = null;
+    } );
 } );
 ```
