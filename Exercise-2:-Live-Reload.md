@@ -5,16 +5,25 @@ In this exercise, we will learn to use `electron-reload` to monitor our files fo
 ### Add `electron-reload` to project
 
 ```
-npm install --save electron-reload
+npm install --save electron-reload electron-is-dev
 ```
 
 ### Modify main.js
 
-Add the following just below the other `require(...)` statements:
+Modify the top of `main.js` to include the following statements:
 
 ```
+const electron = require( "electron" );
+const path = require( "path" );
 const reload = require( "electron-reload" );
-reload( __dirname, { electron: require( "electron" ) } );
+const isDev = require( "electron-is-dev" );
+const { app, BrowserWindow } = electron;
+let mainWindow = null;
+
+if ( isDev ) {
+    const electronPath = path.join( __dirname, "node_modules", ".bin", "electron" );
+    reload( __dirname, { electron: electronPath } );
+}
 ```
 
 ### Create app.js
@@ -22,12 +31,10 @@ reload( __dirname, { electron: require( "electron" ) } );
 Add a file named `app.js` with the following:
 
 ```
-"use strict";
-
-document.addEventListener( "DOMContentLoaded", function() {
-	let version = process.version;
-	let e = document.getElementById( "info" );
-	e.textContent = "I'm running Node.js version: " + version;
+document.addEventListener( "DOMContentLoaded", () => {
+    const version = process.version;
+    const e = document.getElementById( "info" );
+    e.textContent = `I'm running Node.js version: ${ version }`;
 } );
 ```
 
@@ -41,8 +48,8 @@ npm run start
 
 ```
     <h1>Hello from Electron!</h1>
-	<div id="info"></div>
-	<script src="./app.js"></script>
+    <div id="info"></div>
+    <script src="./app.js"></script>
 ```
 
 > After saving index.html, does the application automatically refresh?
