@@ -96,14 +96,14 @@ Create a file named `index.html` with the following:
 
 ### Update package.json
 
-Add a "start" script to npm `scripts`.
+Update the `main` and add a "start" script to `scripts`.
 
 ```
+  "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "electron ."
   },
-
 ```
 
 ### Launch the Application
