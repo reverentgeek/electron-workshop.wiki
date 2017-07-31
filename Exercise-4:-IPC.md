@@ -21,7 +21,7 @@ Modify the button click event to send a message to the Main Process.
 
 ### Modify main.js
 
-Add an instance of `ipcMain` and `dialog` to `main.js`, below `require( "electron" )`.
+Add an instance of `ipcMain` and `dialog` to `main.js`.
 
 ```
 const { app, BrowserWindow, ipcMain, dialog } = electron;
