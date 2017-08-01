@@ -8,10 +8,13 @@ Electron: [official site](http://electron.atom.io/) | [repository](https://githu
 |:---|:---|
 |[electron-debug](https://www.npmjs.com/package/electron-debug)|Useful debugging tools, toggle Chrome Dev Tools|
 |[electron-reload](https://www.npmjs.com/package/electron-reload)|Monitors file changes and automatically reloads application|
+|[electron-is-dev](https://github.com/sindresorhus/electron-is-dev)|Easy way to check if Electron is running in development mode|
 |[electron-packager](https://www.npmjs.com/package/electron-packager)|Create distributable applications (e.g. `.app` and `.exe`) for each platform ([usage reference](https://github.com/electron-userland/electron-packager/blob/master/usage.txt))|
 |[electron-builder](https://www.npmjs.com/package/electron-builder)|Create installers for Electron apps|
 |[electron-updater](https://www.npmjs.com/package/electron-updater)|Auto-updates for Electron apps|
 |[electron-mocha](https://www.npmjs.com/package/electron-mocha)|Mocha tests for Electron|
+|[spectron](https://github.com/electron/spectron)|Official testing framework|
+|[devtron](https://github.com/electron/devtron)|Chrome DevTools extension|
 
 ### Boilerplate / Starter Projects
 
@@ -28,3 +31,5 @@ Electron: [official site](http://electron.atom.io/) | [repository](https://githu
 |[awesome-electron](https://github.com/sindresorhus/awesome-electron)|The largest collection of Electron resources, tools, projects, and more|
 |[photonkit](http://photonkit.com/)|Electron CSS for native-looking desktop applications|
 |[Electron Playbook](https://www.pluralsight.com/courses/electron-playbook)|Video training of tips and techniques building Electron applications, by Rob Conery (Pluralsight subscription required)|
+|[Electron Fundamentals](https://www.pluralsight.com/courses/electron-fundamentals)|Electron fundamentals (Pluralsight subscription required)|
+|[Build a desktop application with Electron](https://egghead.io/courses/build-a-desktop-application-with-electron)|Egghead video tutorial by Cameron Nokes
