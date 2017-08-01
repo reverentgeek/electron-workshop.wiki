@@ -45,7 +45,7 @@ Update `package.json` with the following scripts:
 ```
     "test": "npm run test:main && npm run test:renderer",
     "test:main": "electron-mocha ./tests/main/*.spec.js --reporter spec --colors",
-    "test:renderer": "electron-mocha ./tests/renderer/*.spec.js --renderer --reporter spec --colors"
+    "test:renderer": "electron-mocha ./tests/renderer/*.spec.js --renderer --reporter spec --colors",
 ```
 
 ### Run main tests from the command line
@@ -54,7 +54,7 @@ Update `package.json` with the following scripts:
 npm run test:main
 ```
 
-### Bonus Exercise: Renderer Tests
+### Bonus: Renderer Tests
 
 * Create a file under `./tests/renderer` named `app.spec.js`
 * Add mocha test code to `app.spec.js`
