@@ -47,4 +47,4 @@ Launch the application and click the "Click Me" button.
 
 ### Bonus: Acknowledge the message
 
-It is possible to send messages synchronously as well as asynchronously. Read the `[ipcMain](https://electron.atom.io/docs/api/ipc-main/)` documentation and see if you can create a synchronous message with `ipcRenderer.sendSync()` and `e.returnValue`.
+It is possible to send messages synchronously as well as asynchronously. Read the [ipcMain](https://electron.atom.io/docs/api/ipc-main/) documentation and see if you can create a synchronous message with `ipcRenderer.sendSync()` and `e.returnValue`.
