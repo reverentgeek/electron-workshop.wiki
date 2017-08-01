@@ -6,13 +6,13 @@ In this exercise we will learn about Electron's IPC modules, which lets us send 
 
 Add an instance of `ipcRenderer` to the top of `app.js`.
 
-```
+```javascript
 const { ipcRenderer } = require( "electron" );
 ```
 
 Modify the button click event to send a message to the Main Process.
 
-```
+```javascript
     btn.addEventListener( "click", e => {
         console.log( "I was clicked." );
         ipcRenderer.send( "show-dialog", { message: "The button was clicked" } );
@@ -24,13 +24,13 @@ Modify the button click event to send a message to the Main Process.
 
 Add an instance of `ipcMain` and `dialog` to `main.js`.
 
-```
+```javascript
 const { app, BrowserWindow, ipcMain, dialog } = electron;
 ```
 
 Add an event handler to the bottom of `main.js`.
 
-```
+```javascript
 ipcMain.on( "show-dialog", ( e, arg ) => {
     const msgInfo = {
         title: "My App Alert",
