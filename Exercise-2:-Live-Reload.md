@@ -12,7 +12,7 @@ npm install --save electron-reload electron-is-dev
 
 Modify the top of `main.js` to include the following statements:
 
-```
+```javascript
 const electron = require( "electron" );
 const path = require( "path" );
 const reload = require( "electron-reload" );
@@ -30,7 +30,7 @@ if ( isDev ) {
 
 Add a file named `app.js` with the following:
 
-```
+```javascript
 document.addEventListener( "DOMContentLoaded", () => {
     const version = process.version;
     const e = document.getElementById( "info" );
@@ -46,7 +46,7 @@ npm run start
 
 ### Update index.html
 
-```
+```html
     <h1>Hello from Electron!</h1>
     <div id="info"></div>
     <script src="./app.js"></script>
