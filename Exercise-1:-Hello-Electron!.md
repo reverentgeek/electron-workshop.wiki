@@ -62,7 +62,7 @@ npm install --save-dev electron@beta
 
 Add a file named `main.js` with the following:
 
-```
+```javascript
 const electron = require( "electron" );
 const { app, BrowserWindow } = electron;
 
@@ -88,7 +88,7 @@ app.on( "ready", function() {
 
 Create a file named `index.html` with the following:
 
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -105,7 +105,7 @@ Create a file named `index.html` with the following:
 
 Update the `main` and add a "start" script to `scripts`.
 
-```
+```json
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -125,7 +125,7 @@ npm run start
 
 The `BrowserWindow` has a number of other events, including one named `ready-to-show`. This event is fired when the DOM has finished rendering. You can delay showing the window until the DOM has finished to ensure the user does not see any unstyled content. Your code might look something like this:
 
-```
+```javascript
 app.on( "ready", () => {
     mainWindow = new BrowserWindow( { width: 800, height: 600, show: false } );
     mainWindow.loadURL( `file://${ __dirname }/index.html` );
