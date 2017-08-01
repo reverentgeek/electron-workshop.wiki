@@ -53,3 +53,7 @@ npm run start
 ```
 
 > After saving index.html, does the application automatically refresh?
+
+### Bonus: Make a change to `main.js`
+
+> After making a change and saving `main.js`, does the entire Electron application automatically reload?
