@@ -29,7 +29,6 @@ Electron: [official site](http://electron.atom.io/) | [repository](https://githu
 |Name|Description|
 |:---|:---|
 |[awesome-electron](https://github.com/sindresorhus/awesome-electron)|The largest collection of Electron resources, tools, projects, and more|
-|[photonkit](http://photonkit.com/)|Electron CSS for native-looking desktop applications|
 |[Electron Playbook](https://www.pluralsight.com/courses/electron-playbook)|Video training of tips and techniques building Electron applications, by Rob Conery (Pluralsight subscription required)|
 |[Electron Fundamentals](https://www.pluralsight.com/courses/electron-fundamentals)|Electron fundamentals (Pluralsight subscription required)|
 |[Build a desktop application with Electron](https://egghead.io/courses/build-a-desktop-application-with-electron)|Egghead video tutorial by Cameron Nokes
