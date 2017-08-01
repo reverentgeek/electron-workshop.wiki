@@ -96,4 +96,35 @@ Now start the application.
 npm run start
 ```
 
-Whew! That's a lot!
+> You should see the App menu if you are on macOS, and Edit and View menus.
+
+## Add a Custom Menu
+
+Whew! That's a lot just to get some of the standard menus in place! Next step is to add our custom menu items.
+
+### Modify `menus.js`
+
+Add `shell` to the objects we are pulling out of the Electron API.
+
+```javascript
+const { app, Menu, shell } = require( "electron" );
+```
+
+Add a new Help menu to the `buildMenu()` function.
+
+```javascript
+    template.push( {
+        role: "help",
+        submenu: [ {
+            label: "Take me to Google",
+            accelerator: "CmdOrCtrl+G",
+            click() {
+                shell.openExternal( "https://google.com" );
+            }
+        } ]
+    } );
+```
+
+Save and run the Electron application.
+
+> You should see a Help menu with "Take me to Google". Try clicking the menu item, and try using the keyboard shortcut.
