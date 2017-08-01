@@ -1,6 +1,6 @@
-Every software development process needs good debugging tools. In this exercise, we will learn how to use the Chrome Dev Tools to inspect and debug our **Renderer** code, and Visual Studio Code's debugging tools to debug our **Main Process**.
+Every software development process needs good debugging tools. In this exercise, we will learn how to use the Chrome DevTools to inspect and debug our **Renderer** code, and Visual Studio Code's debugging tools to debug our **Main Process**.
 
-## Debugging Renderer using the Chrome Dev Tools
+## Debugging Renderer using the Chrome DevTools
 
 ### Update index.html
 
@@ -42,11 +42,11 @@ Add a call to `openDevTools()` after the call `loadURL()`
     }
 ```
 
-> You can also use `openDevTools( { detach: true } )` to launch the dev tools in a separate window.
+> You can also use `openDevTools( { detach: true } )` to launch the DevTools in a separate window.
 
-### Use Chrome Dev Tools
+### Use Chrome DevTools
 
-![Chrome Dev Tools](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-chrome-devtools.png)
+![Chrome DevTools](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-chrome-devtools.png)
 
 * Click on Sources
 * Click on `app.js`
@@ -67,7 +67,7 @@ Add a call to `openDevTools()` after the call `loadURL()`
 
 ### Configure Visual Studio Code
 
-![Chrome Dev Tools](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-vs-debug-setup.png)
+![VS Code Debug Configuration](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-vs-debug-setup.png)
 
 * Click Debug icon on left
 * Click gear icon (open launch.json)
@@ -110,3 +110,7 @@ Windows
 > You should be able to inspect local variables and see the call stack.
 
 > You should be able to Step Over (`F10`) and Continue (`F5`).
+
+### Bonus: Add Devtron to your DevTools
+
+Go to the [Devtron](https://electron.atom.io/devtron/) documentation and learn how to add it to your DevTools!
