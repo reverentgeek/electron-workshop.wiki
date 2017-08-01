@@ -128,3 +128,7 @@ Add a new Help menu to the `buildMenu()` function.
 Save and run the Electron application.
 
 > You should see a Help menu with "Take me to Google". Try clicking the menu item, and try using the keyboard shortcut.
+
+## Bonus: Global Shortcuts
+
+On macOS, keyboard shortcuts like Cut (Cmd+X), Copy (Cmd+C), and Paste (Cmd+V) will not work unless those menu items are defined. However, there is a way to add "global" shortcuts to Electron that will work anywhere in your application. Read more about [keyboard shortcuts](https://electron.atom.io/docs/tutorial/keyboard-shortcuts/) and implement your own global shortcut.
