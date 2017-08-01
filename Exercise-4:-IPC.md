@@ -18,6 +18,7 @@ Modify the button click event to send a message to the Main Process.
         ipcRenderer.send( "show-dialog", { message: "The button was clicked" } );
     } );
 ```
+> Note: "show-dialog" is simply the name of the channel we are sending and receiving messages. There is nothing special about this name. We can name these channels anything we want, as long as the names match in the Renderer and Main. If you're using a lot of different channels, you may want to create a module of channel name constants.
 
 ### Modify main.js
 
@@ -43,3 +44,7 @@ ipcMain.on( "show-dialog", ( e, arg ) => {
 Launch the application and click the "Click Me" button.
 
 > Does the dialog box appear?
+
+### Bonus: Acknowledge the message
+
+It is possible to send messages synchronously as well as asynchronously. Read the `[ipcMain](https://electron.atom.io/docs/api/ipc-main/)` documentation and see if you can create a synchronous message with `ipcRenderer.sendSync()` and `e.returnValue`.
