@@ -73,3 +73,27 @@ module.exports = {
     buildMenu
 };
 ```
+
+### Modify `main.js`
+
+Next, we need to modify `main.js` to use the new `menus.js` module we just created.
+
+Add to the top of `main.js`:
+
+```javascript
+const menus = require( "./menus" );
+```
+
+Add to the `app.on( "ready" )` function:
+
+```javascript
+    menus.buildMenu();
+```
+
+Now start the application.
+
+```
+npm run start
+```
+
+Whew! That's a lot!
