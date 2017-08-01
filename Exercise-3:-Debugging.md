@@ -6,7 +6,7 @@ Every software development process needs good debugging tools. In this exercise,
 
 Add a button to index.html:
 
-```
+```html
 <h1>Hello from Electron!</h1>
 <div id="info"></div>
 <p><button id="clickme">Click Me</button></p>
@@ -17,7 +17,7 @@ Add a button to index.html:
 
 Add a click handler to the "Click Me" button.
 
-```
+```javascript
 document.addEventListener( "DOMContentLoaded", () => {
     const version = process.version;
     const info = document.getElementById( "info" );
@@ -35,7 +35,7 @@ document.addEventListener( "DOMContentLoaded", () => {
 
 Add a call to `openDevTools()` after the call `loadURL()`
 
-```
+```javascript
     mainWindow.loadURL( `file://${ __dirname }/index.html` );
     if ( isDev ) {
         mainWindow.webContents.openDevTools();
@@ -80,7 +80,7 @@ Your configuration should now look like:
 
 Mac
 
-```
+```javascript
 "type": "node",
 "request": "launch",
 "name": "Electron Main",
@@ -91,7 +91,7 @@ Mac
 
 Windows
 
-```
+```javascript
 "type": "node",
 "request": "launch",
 "name": "Electron Main",
