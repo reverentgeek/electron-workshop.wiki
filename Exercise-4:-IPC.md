@@ -45,6 +45,10 @@ Launch the application and click the "Click Me" button.
 
 > Does the dialog box appear?
 
-### Bonus: Acknowledge the message
+### Bonus #1: Acknowledge a message asynchronously
+
+After showing the message box, return a message back to the renderer. Hint: you'll need a separate channel, and set up `ipcRenderer.on( ... )` in your `app.js`.
+
+### Bonus #2: Acknowledge a message synchronously
 
 It is possible to send messages synchronously as well as asynchronously. Read the [ipcMain](https://electron.atom.io/docs/api/ipc-main/) documentation and see if you can create a synchronous message with `ipcRenderer.sendSync()` and `e.returnValue`.
