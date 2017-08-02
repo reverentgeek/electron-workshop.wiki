@@ -87,7 +87,8 @@ Mac
 "program": "${workspaceRoot}/main.js",
 "cwd": "${workspaceRoot}",
 "runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron",
-"runtimeArgs": [ "." ]
+"runtimeArgs": [ "." ],
+"protocol": "legacy"
 ```
 
 Windows
@@ -99,7 +100,8 @@ Windows
 "program": "${workspaceRoot}/main.js",
 "cwd": "${workspaceRoot}",
 "runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron.cmd",
-"runtimeArgs": [ "." ]
+"runtimeArgs": [ "." ],
+"protocol": "legacy"
 ```
 
 ### Debug Main.js
