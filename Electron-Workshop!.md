@@ -6,4 +6,13 @@ With Node.js, a good text editor, and some basic Web skills, Electron.js makes i
 * [Visual Studio Code](http://code.visualstudio.com)
 * Optional: [Git](https://git-scm.com/)
 
+### Windows
+
+* [Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools)
+* [Python 2.7](https://www.python.org/downloads/)
+
+### Mac
+
+* Install Xcode, run Xcode and agree to terms
+
 Next: [Exercise 1](./Exercise-1:-Hello-Electron!)
