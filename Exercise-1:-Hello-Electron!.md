@@ -40,7 +40,7 @@ npm init -y
 ### Install Electron
 
 ```
-npm install --save-dev electron
+npm install --save-dev electron --verbose
 ```
 > Note: Every `npm install` in these exercises should be run from command line, from the root of your project directory.
 
@@ -49,7 +49,7 @@ npm install --save-dev electron
 Not yet (as of August 1, 2017). However, you can install the latest beta that _does_ support async/await.
 
 ```
-npm install --save-dev electron@beta
+npm install --save-dev electron@beta --verbose
 ```
 
 ### Open Project in Visual Studio Code
