@@ -65,3 +65,19 @@ document.addEventListener( "DOMContentLoaded", () => {
     } );
 } );
 ```
+
+### Modify `main.js`
+
+Change the file to load to `dadjokes.html`.
+
+```javascript
+    mainWindow.loadURL( `file://${ __dirname }/dadjokes.html` );
+```
+
+## Bonus: Style!
+
+Add [Bootstrap](http://getbootstrap.com/) or some other nice CSS framework.
+
+## Bonus 2: Front-end JS
+
+Use your favorite front-end JavaScript framework, like [React](https://facebook.github.io/react/), [Angular](https://angularjs.org/), [Aurelia](http://aurelia.io/), [Vue](https://vuejs.org/), or good ol' [jQuery](https://jquery.com/)!
