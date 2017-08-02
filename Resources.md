@@ -20,7 +20,7 @@ Electron: [official site](http://electron.atom.io/) | [repository](https://githu
 
 |Name|Description|
 |:---|:---|
-|[electron-prebuilt-compile](https://github.com/paulcbetts/electron-prebuilt-compile)|Drop-in replacement for `electron-prebuilt` that natively supports ES6, TypeScript, React, LESS, Jade, and more|
+|[electron-prebuilt-compile](https://github.com/paulcbetts/electron-prebuilt-compile)|Drop-in replacement for `electron` that natively supports ES6/7, TypeScript, React, LESS, Jade, and more|
 |[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)|Starter that includes basic project structure, helpful utilities, tests, packaging, and installers, but does _not_ include a UI framework (e.g. React or Angular)|
 |[electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate)|Starter with React, Redux, React Router, Webpack, and hot-module reloading|
 
