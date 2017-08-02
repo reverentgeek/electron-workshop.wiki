@@ -76,7 +76,7 @@ Change the file to load to `dadjokes.html`.
 
 ## Bonus: Style!
 
-Add [Bootstrap](http://getbootstrap.com/) or some other nice CSS framework.
+Add [Foundation](http://foundation.zurb.com/), [Bootstrap](http://getbootstrap.com/), [Pure](https://purecss.io/), [Base](http://getbase.org/), [Skeleton](http://getskeleton.com/), or some other nice CSS framework.
 
 ## Bonus 2: Front-end JS
 
