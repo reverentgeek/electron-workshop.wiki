@@ -47,7 +47,7 @@ Launch the application and click the "Click Me" button.
 
 ### Bonus #1: Acknowledge a message asynchronously
 
-After showing the message box, return a message back to the renderer. Hint: you'll need a separate channel, and set up `ipcRenderer.on( ... )` in your `app.js`.
+After showing the message box, return a message back to the renderer. Hint: you'll need a separate channel, use `e.sender.send()` in `main.js`, and set up an `ipcRenderer.on( ... )` in your `app.js`.
 
 ### Bonus #2: Acknowledge a message synchronously
 
