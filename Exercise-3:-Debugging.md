@@ -86,7 +86,8 @@ Mac
 "name": "Electron Main",
 "program": "${workspaceRoot}/main.js",
 "cwd": "${workspaceRoot}",
-"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron"
+"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron",
+"runtimeArgs": [ "." ]
 ```
 
 Windows
@@ -97,7 +98,8 @@ Windows
 "name": "Electron Main",
 "program": "${workspaceRoot}/main.js",
 "cwd": "${workspaceRoot}",
-"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron.cmd"
+"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/electron.cmd",
+"runtimeArgs": [ "." ]
 ```
 
 ### Debug Main.js
