@@ -13,6 +13,10 @@ With Node.js, a good text editor, and some basic Web skills, Electron.js makes i
 
 ### Mac
 
-* Install Xcode, run Xcode and agree to terms
+* Install Xcode command-line tools
+
+```
+xcode-select --install
+```
 
 Next: [Exercise 1](./Exercise-1:-Hello-Electron!)
