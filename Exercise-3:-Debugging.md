@@ -44,6 +44,12 @@ Add a call to `openDevTools()` after the call `loadURL()`
 
 > You can also use `openDevTools( { detach: true } )` to launch the DevTools in a separate window.
 
+### Launch application
+
+```
+npm run start
+```
+
 ### Use Chrome DevTools
 
 ![Chrome DevTools](https://raw.githubusercontent.com/reverentgeek/electron-workshop/master/docs/electron-chrome-devtools.png)
@@ -74,6 +80,7 @@ Add a call to `openDevTools()` after the call `loadURL()`
 * Select Debug Environment: Choose "Node.js"
 * Click "Add Configuration..."
 * Click "Node.js: Electron Main"
+* Change the `protocol` from "legacy" to "inspector" <-- **Very important!**
 * Save the launch.json file
 
 Your configuration should now look like:
