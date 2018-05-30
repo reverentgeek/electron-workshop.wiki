@@ -47,7 +47,7 @@ Launch the application and click the "Click Me" button.
 
 ### Bonus #1: Change the type of dialog window
 
-Try changing the `type` property of the `msgInfo` object to "warning" or "error" (see [documentation](https://electronjs.org/docs/api/dialog#dialogshowmessageboxbrowserwindow-options-callback)).
+Try changing the `type` property of the `msgInfo` object to "warning" or "error." Try adding more buttons. See the [documentation](https://electronjs.org/docs/api/dialog#dialogshowmessageboxbrowserwindow-options-callback).
 
 ### Bonus #2: Acknowledge a message asynchronously
 
