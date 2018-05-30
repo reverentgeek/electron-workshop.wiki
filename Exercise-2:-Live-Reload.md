@@ -5,7 +5,7 @@ In this exercise, we will learn to use `electron-reload` to monitor our files fo
 ### Add `electron-reload` to project
 
 ```
-npm install --save electron-reload electron-is-dev
+npm install electron-reload electron-is-dev
 ```
 
 ### Modify main.js
@@ -13,16 +13,18 @@ npm install --save electron-reload electron-is-dev
 Modify the top of `main.js` to include the following statements:
 
 ```javascript
-const electron = require( "electron" );
-const path = require( "path" );
-const reload = require( "electron-reload" );
-const isDev = require( "electron-is-dev" );
+"use strict";
+
+const electron = require("electron");
+const path = require("path");
+const reload = require("electron-reload");
+const isDev = require("electron-is-dev");
 const { app, BrowserWindow } = electron;
 let mainWindow = null;
 
-if ( isDev ) {
-    const electronPath = path.join( __dirname, "node_modules", ".bin", "electron" );
-    reload( __dirname, { electron: electronPath } );
+if (isDev) {
+	const electronPath = path.join(__dirname, "node_modules", ".bin", "electron");
+	reload(__dirname, { electron: electronPath });
 }
 ```
 
@@ -46,6 +48,8 @@ npm run start
 
 ### Update index.html
 
+Change the HTML inside the `<body>` to the following:
+
 ```html
     <h1>Hello from Electron!</h1>
     <div id="info"></div>
@@ -56,4 +60,4 @@ npm run start
 
 ### Bonus: Make a change to `main.js`
 
-> After making a change and saving `main.js`, does the entire Electron application automatically reload?
+> After making a change and saving `main.js` (e.g. change the BrowserWindow `width` value), does the entire Electron application automatically reload?
