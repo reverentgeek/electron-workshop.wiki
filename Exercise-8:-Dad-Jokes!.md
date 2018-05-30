@@ -5,7 +5,7 @@ Let's have a little fun creating an Electron application you can use to search f
 We'll use `axios` to make REST API calls to the [ICanHazDadJoke](https://icanhazdadjoke.com/api) API service.
 
 ```
-npm install --save axios
+npm install axios
 ```
 
 ### Create `dadjokes.html`
@@ -74,10 +74,10 @@ Change the file to load to `dadjokes.html`.
     mainWindow.loadURL( `file://${ __dirname }/dadjokes.html` );
 ```
 
-## Bonus: Style!
+## Bonus #1: Style!
 
 Add [Foundation](http://foundation.zurb.com/), [Bootstrap](http://getbootstrap.com/), [Pure](https://purecss.io/), [Base](http://getbase.org/), [Skeleton](http://getskeleton.com/), or some other nice CSS framework.
 
-## Bonus 2: Front-end JS
+## Bonus #2: Front-end JS
 
-Use your favorite front-end JavaScript framework, like [React](https://facebook.github.io/react/), [Angular](https://angularjs.org/), [Aurelia](http://aurelia.io/), [Vue](https://vuejs.org/), or good ol' [jQuery](https://jquery.com/)!
+Use your favorite front-end JavaScript framework, like [React](https://facebook.github.io/react/), [Angular](https://angularjs.org/), [Vue](https://vuejs.org/), or good ol' [jQuery](https://jquery.com/)!
