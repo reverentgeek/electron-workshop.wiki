@@ -53,4 +53,4 @@ After showing the message box, return a message back to the renderer. Hint: you'
 
 ### Bonus #2: Acknowledge a message synchronously
 
-It is possible to send messages synchronously as well as asynchronously. Read the [ipcMain](https://electron.atom.io/docs/api/ipc-main/) documentation and see if you can create a synchronous message with `ipcRenderer.sendSync()` and `e.returnValue`.
+It is possible to send messages synchronously as well as asynchronously. Read the [ipcMain](https://electronjs.org/docs/api/ipc-main) documentation and see if you can create a synchronous message with `ipcRenderer.sendSync()` and `e.returnValue`.
