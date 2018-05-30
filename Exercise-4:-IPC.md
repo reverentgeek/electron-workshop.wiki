@@ -45,10 +45,14 @@ Launch the application and click the "Click Me" button.
 
 > Does the dialog box appear?
 
-### Bonus #1: Acknowledge a message asynchronously
+### Bonus #1: Change the type of dialog window
+
+Try changing the `type` property of the `msgInfo` object to "warning" or "error" (see [documentation](https://electronjs.org/docs/api/dialog#dialogshowmessageboxbrowserwindow-options-callback)).
+
+### Bonus #2: Acknowledge a message asynchronously
 
 After showing the message box, return a message back to the renderer. Hint: you'll need a separate channel, use `e.sender.send()` in `main.js`, and set up an `ipcRenderer.on( ... )` in your `app.js`.
 
-### Bonus #2: Acknowledge a message synchronously
+### Bonus #3: Acknowledge a message synchronously
 
 It is possible to send messages synchronously as well as asynchronously. Read the [ipcMain](https://electron.atom.io/docs/api/ipc-main/) documentation and see if you can create a synchronous message with `ipcRenderer.sendSync()` and `e.returnValue`.
