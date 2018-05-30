@@ -40,17 +40,11 @@ npm init -y
 ### Install Electron
 
 ```
-npm install --save-dev electron --verbose
+npm install --save-dev electron
 ```
 > Note: Every `npm install` in these exercises should be run from command line, from the root of your project directory.
 
-#### Question: Does Electron support JavaScript async/await?
-
-Not yet (as of August 1, 2017). However, you can install the latest beta that _does_ support async/await.
-
-```
-npm install --save-dev electron@beta --verbose
-```
+> Note: If there is an issue downloading electron, you can add the `--verbose` switch to see more details.
 
 ### Open Project in Visual Studio Code
 
@@ -74,11 +68,11 @@ app.on( "window-all-closed", () => {
     }
 } );
 
-app.on( "ready", function() {
+app.on( "ready", () =>ind {
     mainWindow = new BrowserWindow( { width: 800, height: 600 } );
     mainWindow.loadURL( `file://${ __dirname }/index.html` );
 
-    mainWindow.on( "closed", function() {
+    mainWindow.on( "closed", () => {
         mainWindow = null;
     } );
 } );
