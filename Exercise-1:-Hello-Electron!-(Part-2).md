@@ -1,5 +1,3 @@
-## Part 2
-
 ### Open Project in Visual Studio Code
 
 1. Launch Visual Studio Code
