@@ -19,4 +19,4 @@ With Node.js, a good text editor, and some basic Web skills, Electron.js makes i
 xcode-select --install
 ```
 
-Next: [Exercise 1](./Exercise-1:-Hello-Electron!)
+Next: [Exercise 1 (Part 1)](.//Exercise-1:-Hello-Electron!-(Part-1))
