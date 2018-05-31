@@ -124,4 +124,6 @@ Windows
 
 ### Bonus: Add Devtron to your DevTools
 
-Go to the [Devtron](https://electron.atom.io/devtron/) documentation and learn how to add it to your DevTools!
+~~Go to the [Devtron](https://electron.atom.io/devtron/) documentation and learn how to add it to your DevTools!~~
+
+Whoops, it appears Devtron is currently broken for Electron 2.0 😢 
