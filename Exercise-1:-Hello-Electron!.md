@@ -48,4 +48,4 @@ npm install --save-dev electron
 
 ## Wait here!
 
-We will work together to finish Exercise 1 in [Part 2](Exercise-1:-Hello-Electron!-(Part-2))!
+We will work together to finish Exercise 1 in [Part 2](./Exercise-1:-Hello-Electron!-(Part-2))!
