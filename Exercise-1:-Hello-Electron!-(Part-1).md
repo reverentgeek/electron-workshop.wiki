@@ -46,6 +46,6 @@ npm install --save-dev electron
 
 > Note: If there is an issue downloading electron, you can add the `--verbose` switch to see more details.
 
-## STOP!
+<img src="https://github.com/reverentgeek/electron-workshop/raw/master/stahp.png" width="300" />
 
 We will work together to finish Exercise 1 in [Part 2](./Exercise-1:-Hello-Electron!-(Part-2))!
